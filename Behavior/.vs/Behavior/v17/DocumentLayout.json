@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\giteehouse\\Unity\\Behavior\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|c:\\giteehouse\\unity\\behavior\\assets\\scripts\\myseek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\myseek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|c:\\giteehouse\\unity\\behavior\\assets\\scripts\\mycanseeobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mycanseeobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|C:\\giteehouse\\Unity\\Behavior\\assets\\behavior designer movement\\scripts\\tasks\\seek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|solutionrelative:assets\\behavior designer movement\\scripts\\tasks\\seek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|C:\\giteehouse\\Unity\\Behavior\\assets\\behavior designer movement\\scripts\\tasks\\canseeobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|solutionrelative:assets\\behavior designer movement\\scripts\\tasks\\canseeobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|C:\\giteehouse\\Unity\\Behavior\\assets\\behavior designer movement\\scripts\\tasks\\patrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|solutionrelative:assets\\behavior designer movement\\scripts\\tasks\\patrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|C:\\giteehouse\\Unity\\Behavior\\assets\\behavior designer\\runtime\\behaviortree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|solutionrelative:assets\\behavior designer\\runtime\\behaviortree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|C:\\giteehouse\\Unity\\Behavior\\assets\\behavior designer\\runtime\\behaviordesigner.runtime.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F025B204-B652-7DBC-9899-0807ACA7AC50}|Assembly-CSharp.csproj|solutionrelative:assets\\behavior designer\\runtime\\behaviordesigner.runtime.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\giteehouse\\Unity\\Behavior\\Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\GetActionInputValue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\GetActionInputValue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\giteehouse\\Unity\\Behavior\\Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\CheckActionInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\CheckActionInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\giteehouse\\Unity\\Behavior\\Assets\\ParadoxNotion\\NodeCanvas\\README.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\ParadoxNotion\\NodeCanvas\\README.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Seek.cs",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Behavior Designer Movement\\Scripts\\Tasks\\Seek.cs",
+              "RelativeDocumentMoniker": "Assets\\Behavior Designer Movement\\Scripts\\Tasks\\Seek.cs",
+              "ToolTip": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Behavior Designer Movement\\Scripts\\Tasks\\Seek.cs",
+              "RelativeToolTip": "Assets\\Behavior Designer Movement\\Scripts\\Tasks\\Seek.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T08:44:24.142Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyCanSeeObject.cs",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Scripts\\MyCanSeeObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MyCanSeeObject.cs",
+              "ToolTip": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Scripts\\MyCanSeeObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MyCanSeeObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:07:19.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MySeek.cs",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Scripts\\MySeek.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MySeek.cs",
+              "ToolTip": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Scripts\\MySeek.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MySeek.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T08:41:24.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CanSeeObject.cs",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Behavior Designer Movement\\Scripts\\Tasks\\CanSeeObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Behavior Designer Movement\\Scripts\\Tasks\\CanSeeObject.cs",
+              "ToolTip": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Behavior Designer Movement\\Scripts\\Tasks\\CanSeeObject.cs",
+              "RelativeToolTip": "Assets\\Behavior Designer Movement\\Scripts\\Tasks\\CanSeeObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T06:53:27.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Patrol.cs",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Behavior Designer Movement\\Scripts\\Tasks\\Patrol.cs",
+              "RelativeDocumentMoniker": "Assets\\Behavior Designer Movement\\Scripts\\Tasks\\Patrol.cs",
+              "ToolTip": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Behavior Designer Movement\\Scripts\\Tasks\\Patrol.cs",
+              "RelativeToolTip": "Assets\\Behavior Designer Movement\\Scripts\\Tasks\\Patrol.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwCoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T06:31:04.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BehaviorTree.cs",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Behavior Designer\\Runtime\\BehaviorTree.cs",
+              "RelativeDocumentMoniker": "Assets\\Behavior Designer\\Runtime\\BehaviorTree.cs",
+              "ToolTip": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Behavior Designer\\Runtime\\BehaviorTree.cs",
+              "RelativeToolTip": "Assets\\Behavior Designer\\Runtime\\BehaviorTree.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:43:26.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BehaviorDesigner.Runtime.dll",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Behavior Designer\\Runtime\\BehaviorDesigner.Runtime.dll",
+              "RelativeDocumentMoniker": "Assets\\Behavior Designer\\Runtime\\BehaviorDesigner.Runtime.dll",
+              "ToolTip": "C:\\giteehouse\\Unity\\Behavior\\Assets\\Behavior Designer\\Runtime\\BehaviorDesigner.Runtime.dll",
+              "RelativeToolTip": "Assets\\Behavior Designer\\Runtime\\BehaviorDesigner.Runtime.dll",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001697|",
+              "WhenOpened": "2026-04-29T12:43:20.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetActionInputValue.cs",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\Behavior\\Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\GetActionInputValue.cs",
+              "RelativeDocumentMoniker": "Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\GetActionInputValue.cs",
+              "ToolTip": "C:\\giteehouse\\Unity\\Behavior\\Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\GetActionInputValue.cs",
+              "RelativeToolTip": "Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\GetActionInputValue.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:32:17.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CheckActionInput.cs",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\Behavior\\Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\CheckActionInput.cs",
+              "RelativeDocumentMoniker": "Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\CheckActionInput.cs",
+              "ToolTip": "C:\\giteehouse\\Unity\\Behavior\\Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\CheckActionInput.cs",
+              "RelativeToolTip": "Assets\\ParadoxNotion\\_Resources\\NodeCanvas Resources\\Integrations\\UnityNewInputSystem\\CheckActionInput.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:32:05.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "README.txt",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\Behavior\\Assets\\ParadoxNotion\\NodeCanvas\\README.txt",
+              "RelativeDocumentMoniker": "Assets\\ParadoxNotion\\NodeCanvas\\README.txt",
+              "ToolTip": "C:\\giteehouse\\Unity\\Behavior\\Assets\\ParadoxNotion\\NodeCanvas\\README.txt",
+              "RelativeToolTip": "Assets\\ParadoxNotion\\NodeCanvas\\README.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-29T12:28:48.154Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
