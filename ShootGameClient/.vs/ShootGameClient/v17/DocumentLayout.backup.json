@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\giteehouse\\Unity\\ShootGameClient\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B040BF6-732F-98F3-D080-1A3A2EA89243}|Assembly-CSharp.csproj|c:\\giteehouse\\unity\\shootgameclient\\assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B040BF6-732F-98F3-D080-1A3A2EA89243}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B040BF6-732F-98F3-D080-1A3A2EA89243}|Assembly-CSharp.csproj|C:\\giteehouse\\Unity\\ShootGameClient\\assets\\scripts\\photonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B040BF6-732F-98F3-D080-1A3A2EA89243}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\photonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\ShootGameClient\\Assets\\Scripts\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UIManager.cs",
+              "ToolTip": "C:\\giteehouse\\Unity\\ShootGameClient\\Assets\\Scripts\\UIManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UIManager.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T07:33:46.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PhotonManager.cs",
+              "DocumentMoniker": "C:\\giteehouse\\Unity\\ShootGameClient\\Assets\\Scripts\\PhotonManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PhotonManager.cs",
+              "ToolTip": "C:\\giteehouse\\Unity\\ShootGameClient\\Assets\\Scripts\\PhotonManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PhotonManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T07:30:10.926Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
